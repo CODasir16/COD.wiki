@@ -13,19 +13,6 @@ Realizar auditoria del proyecto.
 Usar las tecnologías utilizadas en clase.
 Dar seguridad a los sistemas que pondremos en marcha. 
 
-**Tecnologías utilizadas**
-
-Servidores Rack, sobremesa y Raspberrys. 
-Sistemas operativos Windows y Linux.
-Equipos y material de red (switchs, routers, cableado, …).
-Software HTTP, FTP, proxy…
-Software opensource para la implantación del sistema y desarrollo de la aplicación web.
-HTML, CSS, Javascript y PHP.
-MySQL y DIA.
-Software de clonezilla para la implantación de la maquetas de los equipos por red y equipo a equipo.
-Aplicación web kanban  ​https://waffle.io​ .
-
-
 _**Miembros del equipo COD**_
 
 Carlos del Cerro Tenorio
