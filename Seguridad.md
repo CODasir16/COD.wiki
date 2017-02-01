@@ -66,8 +66,8 @@
 * Encriptación de los datos.
 
 **Normas para los componentes de COD en el proyecto integrador**
--    Respetar normas en todo momento (no permitir comer, beber o fumar en el aula…)
--    Limpieza de los equipos (paños y productos adecuados).
--     Sólo acceso de personal autorizado en el proyecto.
--     Evitar entrar a páginas de internet poco seguras (el centro puede tener un proxy o utilizar uno externo).
--     De cara al usuario de los equipos: Prevención de riesgos laborales (Posición correcta, protector de pantalla, cuidar que los cables estén en buen estado).
+*   Respetar normas en todo momento (no permitir comer, beber o fumar en el aula…)
+*   Limpieza de los equipos (paños y productos adecuados).
+*   Sólo acceso de personal autorizado en el proyecto.
+*   Evitar entrar a páginas de internet poco seguras (el centro puede tener un proxy o utilizar uno externo).
+*   De cara al usuario de los equipos: Prevención de riesgos laborales (Posición correcta, protector de pantalla, cuidar que los cables estén en buen estado).
