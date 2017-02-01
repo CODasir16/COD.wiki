@@ -1,5 +1,5 @@
 Esquema de la red
 
-![](https://fotos.subefotos.com/359a6b3d46a253295426b98037400859o.png)
+![Esquema](https://fotos.subefotos.com/5ee4dc886bb64c002ce8d6a7e105fa60o.png)
 
 El sitio para COD será 192.168.1.45
