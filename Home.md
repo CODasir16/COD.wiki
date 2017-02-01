@@ -1,1 +1,20 @@
-Welcome to the COD wiki!
+## **Welcome to the COD wiki!**
+
+La empresa Pother (Project on the rack) ha solicitado los servicios a nuestra empresa COD para poner en marcha el proyecto integrador. Nosotros les ofreceremos las soluciones hardware y software para resolver este supuesto que nos plantean. Este proyecto tendrá como objetivos principales:
+
+Poner a punto los servidores.
+Instalar, configurar y administrar los SO.
+Configurar las Raspberrys.
+Instalar, configurar y administrar la BBDD.
+Creación de un portal que dará servicio de entrada a los CMS de Wordpress.
+Implantar un cluster de alta disponibilidad.
+Implantar seguridad física y lógica.
+Realizar auditoria del proyecto.
+Usar las tecnologías utilizadas en clase.
+Dar seguridad a los sistemas que pondremos en marcha. 
+
+_**Miembros del equipo COD**_
+
+Carlos del Cerro Tenorio
+Óscar Ramírez
+David Burgos
