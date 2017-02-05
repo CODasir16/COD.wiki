@@ -1,1 +1,1 @@
-> <iframe frameborder="no" width="560" height="315" src="http://www.wideo.co/embed/18880501486307347686?width=560&height=315&repeat=false&autoplay=false"></iframe> > ls -l
+[http://www.wideo.co/view/18880501486307347686?utm_source=CopyPaste&utm_medium=share&utm_campaign=editor](COD)
