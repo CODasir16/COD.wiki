@@ -4,3 +4,7 @@ Esquema de la red
 
 Rack
 ![](https://fotos.subefotos.com/46476b7769d7dfa4f035d0f3dcbbd94fo.jpg)
+
+Packet Tracer
+
+[https://fotos.subefotos.com/6a620b12ec9cadbd63c93fffa2af95a9o.png](Packet Tracer)
