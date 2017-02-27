@@ -1,5 +1,7 @@
 ## **Welcome to the COD wiki!**
 
+![Pother](https://fotos.subefotos.com/f027c5582e70074deddbc5b53066e00bo.png)
+
 La empresa Pother (Project on the rack) ha solicitado los servicios a nuestra empresa COD para poner en marcha el proyecto integrador. Nosotros les ofreceremos las soluciones hardware y software para resolver este supuesto que nos plantean. Este proyecto tendrá como objetivos principales:
 
 * Poner a punto los servidores.
