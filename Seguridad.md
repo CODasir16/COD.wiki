@@ -9,7 +9,7 @@
 * Seguridad de la red interna, conexiones y cableado (switches, patch panel, regletas, cables Ethernet, etc.).
 * Extintor antiincendios homologado.
 * Doble filtro para controlar la electricidad del local con dos cuadros.
-* Implementación del SAI 
+* Implementación del SAI (no utilizado en el proyecto).
 * Copias de Seguridad en almacenamiento o soporte físico con los servidores (uso de NAS, Almacenamiento Conectado en Red). * Volcamos las copias de seguridad en un periodo de tiempo al servidor.
 
 **Cluster Alta Disponibilidad**
