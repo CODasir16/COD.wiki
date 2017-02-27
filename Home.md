@@ -20,3 +20,4 @@ _**Miembros del equipo COD**_
 Carlos del Cerro Tenorio
 Óscar Ramírez
 David Burgos
+![COD](https://fotos.subefotos.com/1ad35fe67c1e1564cbdd85bc04ae6850o.png)
