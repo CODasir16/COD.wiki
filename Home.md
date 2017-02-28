@@ -1,4 +1,4 @@
-## **Welcome to the COD wiki!**
+**Welcome to the COD wiki!**
 
 ![Pother](https://fotos.subefotos.com/f027c5582e70074deddbc5b53066e00bo.png)
 
