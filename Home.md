@@ -16,13 +16,9 @@ La empresa Pother (Project on the rack) ha solicitado los servicios a nuestra em
 * Realizar auditoria del proyecto.
 * Usar las tecnologías utilizadas en clase.
 * Dar seguridad a los sistemas que pondremos en marcha. 
-
+***
 _**Miembros del equipo COD**_ (Code Or Digit)
 
 Óscar Ramírez, David Burgos y Carlos del Cerro Tenorio
 
 ![COD](https://fotos.subefotos.com/1ad35fe67c1e1564cbdd85bc04ae6850o.png)
-
-***
-
-***
