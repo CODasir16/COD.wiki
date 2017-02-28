@@ -1,3 +1,5 @@
+
+***
 ## **Welcome to the COD wiki!**
 
 ![Pother](https://fotos.subefotos.com/f027c5582e70074deddbc5b53066e00bo.png)
@@ -20,3 +22,7 @@ _**Miembros del equipo COD**_ (Code Or Digit)
 Óscar Ramírez, David Burgos y Carlos del Cerro Tenorio
 
 ![COD](https://fotos.subefotos.com/1ad35fe67c1e1564cbdd85bc04ae6850o.png)
+
+***
+
+***
