@@ -4,11 +4,11 @@ Configuración de Rapberrys
 Solución para los problemas con los permisos. Cambiamos los grupos y damos permisos para que solo nuestro grupo pueda modificar:
 ![](https://fotos.subefotos.com/d585b438efdb1ff88dfc37cc0f962ed1o.png)
 
-Copias de seguridad desde crontab.
+**_Copias de seguridad programadas desde crontab:_** 10 18 tar -zcvf /home/cod1/bak/homecod1.tgz /home/cod1 && scp /home/cod1/bak/homecod1.tgz 192.168.1.6:/mnt/greyjoy/bak/cod/cod1/homecod1.tgz
 
 Instalación de DNS y Directorio Activo en Targaryen. Después lo hemos configurado y hemos creado las GPO.
 
-Problema con Lannister --> Al final hemos utilizado una Raspberry con Ubuntu 14.04 para instalar después el proxy (Squid3).
+_**Problema con Lannister -->**_ Al final hemos utilizado una Raspberry con Ubuntu 14.04 para instalar después el proxy (Squid3).
 
 Instalación de SAMBA para compartir recursos y acceso remoto mediante escritorio remoto de Windows. En Ubuntu usaremos RDP/VNC.
 
