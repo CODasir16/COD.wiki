@@ -1,4 +1,4 @@
-_**Video animado sobre el proyecto Pothers:**_
+_**Video animado sobre el proyecto Pother:**_
 
 Explicación del proyecto Pother en vídeo presentación:
 
