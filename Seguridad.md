@@ -67,3 +67,8 @@
 * Sólo acceso de personal autorizado en el proyecto.
 * Evitar entrar a páginas de internet poco seguras (el centro puede tener un proxy o utilizar uno externo).
 * De cara al usuario de los equipos: Prevención de riesgos laborales (Posición correcta, protector de pantalla, cuidar que los cables estén en buen estado).
+
+
+**Proxy**
+Restricción de páginas web y de palabras
+![Configuración](https://fotos.subefotos.com/ec5c3972dfc387feb1f86c7e6ae1eb20o.jpg)
