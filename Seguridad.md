@@ -15,7 +15,7 @@
 **Cluster Alta Disponibilidad**
 **Monitorización HW de los servidores que utilizamos.**
 
-**Planificación de la Seguridad lógica**
+**Planificación de la Seguridad lógica para los servidores**
 
 **NAS (Ubuntu Server 16.04. Almacenamiento de copias de seguridad)**
 * Contraseña de login
