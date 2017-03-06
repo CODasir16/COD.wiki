@@ -18,7 +18,6 @@
 **Planificación de la Seguridad lógica**
 
 **NAS (Ubuntu Server 16.04. Almacenamiento de copias de seguridad)**
-* Contraseña de acceso a la BIOS 
 * Contraseña de login
 * Actualizaciones automáticas
 * Comprobar la integridad del sistema con rkhunter
@@ -27,7 +26,6 @@
 * Cifrar copias de seguridad y guardarlas
 * Auditoría de seguridad
 **Servidor proxy (Ubuntu 16.04) + Firewall → squid 3**
-* Contraseña de acceso a la BIOS 
 * Contraseña de login
 * Actualizaciones automáticas
 * Comprobar la integridad del sistema con rkhunter
@@ -38,7 +36,6 @@
 **Active Directory (Windows Server 2012, Dominio) → sfc**
 * Políticas y directivas de seguridad
 * Antivirus para windows
-* Contraseña de acceso a la BIOS 
 * Contraseña de login
 * Actualizaciones automáticas
 * Comprobar la integridad del sistema con rkhunter
@@ -49,8 +46,7 @@
 * Seguridad Web
 * Certificado SSL
 * Cluster de Alta Disponibilidad
-* Apache 2
-* Contraseña de acceso a la BIOS 
+* Apache 2 
 * Contraseña de login en BBDD (mysql)
 * Permisos FTP (no permitir anónimos)
 * Actualizaciones automáticas
