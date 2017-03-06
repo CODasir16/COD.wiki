@@ -10,4 +10,7 @@ En este sitio se podrá navegar de manera cómoda, en un entorno amigable y aten
 
 ![CETME77](https://fotos.subefotos.com/9417ad6e9350f2dcbf836993dcad3946o.png)
 
+El blog es del grupo de música de uno de los miembros COD, Carlos. El blog CETME 77, incluye: 
+Menú, Archivo PDF, Sonido Soundcloud, Pop-Up a Youtube, Slide & FanBox Twitter y Facebook, Script, Favicon, Adsense, Analytics, Subscripción, Cursor, Template modificado, Pie de página con Copyrigth, Contador de visitas, Enlaces a otros blogs, buscador, vídeo, archivo del blog, tags y revista. Hay varios post subidos actualmente y tiene un diseño responsive. 
+
 Para ofrecer este servicio hemos programado un CRUD (altas, bajas, modificaciones y consultas). Este CRUD dará acceso a la página web mediante un registro previo (o un login si ya estamos registrados). El usuario administrador tendrá acceso al panel CRUD donde podrá gestionar y administrar a los usuarios. Un usuario registrado cualquiera accederá directamente al servicio de Wordpress. Para crear el sitio web utilizaremos los lenguajes aprendidos HTML, CSS, Javascript, PHP.
