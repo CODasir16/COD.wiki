@@ -17,5 +17,5 @@ _**Problema con Lannister -->**_ Al final hemos utilizado una Raspberry con Ubun
 
 Instalación de SAMBA para compartir recursos y acceso remoto mediante escritorio remoto de Windows. En Ubuntu usaremos RDP/VNC.
 
-Script PHP para la rotación de las copias de seguridad.
+_**Script PHP para la rotación de las copias de seguridad.**_
 
