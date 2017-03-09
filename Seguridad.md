@@ -72,3 +72,6 @@
 **Proxy**
 Restricción de páginas web y de palabras
 ![Configuración](https://fotos.subefotos.com/ec5c3972dfc387feb1f86c7e6ae1eb20o.jpg)
+
+Por último haremos las pruebas de monitoreo y auditoría de seguridad.
+La auditoría web la haremos mediante ZAP una vez subida nuestra página al servidor.
