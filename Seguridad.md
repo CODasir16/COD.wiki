@@ -12,48 +12,40 @@
 * Implementación del SAI (no utilizado en el proyecto).
 * Copias de Seguridad en almacenamiento o soporte físico con los servidores (uso de NAS, Almacenamiento Conectado en Red). * Volcamos las copias de seguridad en un periodo de tiempo al servidor.
 
-**Cluster Alta Disponibilidad**
 **Monitorización HW de los servidores que utilizamos.**
 
 **Planificación de la Seguridad lógica para los servidores**
 
 **NAS (Ubuntu Server 16.04. Almacenamiento de copias de seguridad)**
-* Contraseña de login
-* Actualizaciones automáticas
-* Comprobar la integridad del sistema con rkhunter
-* Configuraciones DNS, IP
+* Contraseña de login (acceso por todos los equipos).
+* Configuraciones DNS, IP.
 * Comprobación de la disponibilidad del sistema (comprobación de puertos, escuchas... con nmap).
-* Cifrar copias de seguridad y guardarlas
+* Cifrar copias de seguridad y guardarlas.
 * Auditoría de seguridad
 **Servidor proxy (Ubuntu 16.04) + Firewall → squid 3**
-* Contraseña de login
-* Actualizaciones automáticas
-* Comprobar la integridad del sistema con rkhunter
-* Configuraciones DNS, IP
+* Contraseña de login (acceso por todos los equipos).
+* Comprobar la integridad del sistema con rkhunter.
+* Configuraciones DNS, IP.
 * Comprobación de la disponibilidad del sistema (comprobación de puertos, escuchas... con nmap).
-* Auditoría de seguridad
+* Auditoría de seguridad.
 * Firewall: IPTABLES o UFW
 **Active Directory (Windows Server 2012, Dominio) → sfc**
-* Políticas y directivas de seguridad
-* Antivirus para windows
-* Contraseña de login
-* Actualizaciones automáticas
-* Comprobar la integridad del sistema con rkhunter
-* Configuraciones DNS, IP
+* Políticas y directivas de seguridad para el directorio activo.
+* Contraseña de login.
+* Configuraciones DNS, IP.
 * Comprobación de la disponibilidad del sistema (comprobación de puertos, escuchas... con nmap).
-* Auditoría de seguridad
+* Auditoría de seguridad.
 **Raspberry (Pixel y Lite) + Servidor web**
-* Seguridad Web
+* Seguridad Web con ZAP para nuestra página web.
 * Certificado SSL
-* Cluster de Alta Disponibilidad
 * Apache 2 
 * Contraseña de login en BBDD (mysql)
-* Permisos FTP (no permitir anónimos)
-* Actualizaciones automáticas
-* Comprobar la integridad del sistema con rkhunter
-* Configuraciones DNS, IP
+* Permisos FTP (no permitir anónimos).
+* Actualizaciones automáticas.
+* Comprobar la integridad del sistema con rkhunter.
+* Configuraciones DNS, IP.
 * Comprobación de la disponibilidad del sistema (comprobación de puertos, escuchas... con nmap).
-* Auditoría de seguridad
+* Auditoría de seguridad de las Raspberrys.
 
 **Seguridad con las contraseñas y datos del equipo COD**
 * Una de esas técnicas que podemos utilizar es el uso adecuado de contraseñas que estén compuestas por números, mayúsculas, minúsculas y símbolos.
